@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#08090d" />
+    <meta
+      name="description"
+      content="MyPortfolio — Photography & Videography portfolio."
+    />
+    <title>MyPortfolio — Visual Stories</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="MyPortfolio home">
+        MY<span>PORTFOLIO</span><i>®</i>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">WORK</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <a class="availability" href="#contact">
+        <span></span> AVAILABLE FOR PROJECTS
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div
+          class="hero-image"
+          role="img"
+          aria-label="Cinematic mountain landscape"
+        ></div>
+        <div class="hero-shade"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span>01</span> PHOTOGRAPHY&nbsp; / &nbsp;FILM&nbsp; / &nbsp;VISUAL
+            ART
+          </p>
+
+          <h1>FRAMES<br />THAT <em>FEEL.</em></h1>
+
+          <p class="hero-copy">
+            Capturing light, emotion and the moments<br class="desktop-only" />
+            that deserve to be remembered.
+          </p>
+
+          <a class="text-link" href="#work">
+            EXPLORE SELECTED WORK <span>↘</span>
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <span>INDEPENDENT VISUAL CREATOR</span>
+          <span>BANGKOK, THAILAND</span>
+          <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
+        <div class="hero-number">MP—001</div>
+      </section>
+
+      <!-- WORK / GALLERY -->
+      <section class="work-section section-pad" id="work">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow"><span>02</span> SELECTED PROJECTS / 2024—2026</p>
+            <h2>THE<br /><em>VISUAL ARCHIVE.</em></h2>
+          </div>
+
+          <p class="section-note">
+            A collection of moments, places<br />
+            and stories seen through my lens.
+          </p>
+        </div>
+
+        <!-- FILTER -->
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">
+            ALL MY WORK <sup></sup>
+          </button>
+          <button class="filter" data-filter="video">VIDEO</button>
+          <button class="filter" data-filter="photo">PHOTOGRAPHY</button>
+          <button class="filter" data-filter="work">WORK</button>
+        </div>
+
+        <!-- EDITORIAL GALLERY -->
+        <div class="editorial-gallery">
+          <!-- 01 VIDEO CAROUSEL LONG VIDEO -->
+          <section class="gallery-group video-group" data-category="video">
+            <div class="gallery-heading">
+              <p class="eyebrow"><span>I</span> VIDEO</p>
+              <span class="gallery-label">AUTO PLAY / SELECTED FILMS</span>
+            </div>
+
+            <div class="video-carousel">
+              <button
+                class="carousel-arrow carousel-prev"
+                aria-label="Previous"
+              >
+                ←
+              </button>
+
+              <div class="video-track">
+                <!-- PROJECT 01 Carousel LONG VIDEO -->
+                <button
+                  class="project project-wide"
+                  data-carousel="true"
+                  data-kind="video"
+                  data-video="https://www.youtube-nocookie.com/embed/TpCzFhMVwS8"
+                  data-title="LONG VIDEO"
+                  data-category="VIDEO"
+                  data-description="Long-form video for promoting events organized for organizations—filmed, edited, and directed by me."
+                  data-image="https://i.ytimg.com/vi/TpCzFhMVwS8/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/TpCzFhMVwS8/maxresdefault.jpg"
+                    alt="LONG VIDEO"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>01 / VIDEO</span>
+                    <span>LONG VIDEO ↗</span>
+                  </span>
+                  <span class="project-index">01</span>
+                </button>
+
+                <!-- PROJECT 02 Carousel LONG VIDEO -->
+                <button
+                  class="project project-wide"
+                  data-carousel="true"
+                  data-kind="video"
+                  data-video="https://www.youtube-nocookie.com/embed/Aqf6NVTybpQ"
+                  data-title="LONG VIDEO"
+                  data-category="VIDEO"
+                  data-description="Long-form video for promoting events organized for organizations—filmed, edited, and directed by me."
+                  data-image="https://i.ytimg.com/vi/Aqf6NVTybpQ/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/Aqf6NVTybpQ/maxresdefault.jpg"
+                    alt="LONG VIDEO"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>02 / VIDEO</span>
+                    <span>LONG VIDEO ↗</span>
+                  </span>
+                  <span class="project-index">02</span>
+                </button>
+
+                <!-- PROJECT 03 Carousel SHORT VIDEO -->
+                <button
+                  class="project project-wide"
+                  data-carousel="true"
+                  data-kind="video"
+                  data-title="SHORT VIDEO"
+                  data-category="VIDEO"
+                  data-description="Short-form promotional video for selling a course—filmed, edited, and directed by me."
+                  data-video="https://www.youtube-nocookie.com/embed/J9GrXTwJ6tk"
+                  data-image="https://i.ytimg.com/vi/J9GrXTwJ6tk/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/J9GrXTwJ6tk/maxresdefault.jpg"
+                    alt="SHORT VIDEO"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>03 / VIDEO</span>
+                    <span>SHORT VIDEO ↗</span>
+                  </span>
+                  <span class="project-index">03</span>
+                </button>
+
+                <!-- PROJECT 04 Carousel SHORT VIDEO -->
+                <button
+                  class="project project-wide"
+                  data-carousel="true"
+                  data-kind="video"
+                  data-title="VERTICAL REEL"
+                  data-category="VIDEO"
+                  data-description="Vertical short-form video."
+                  data-video="https://www.youtube-nocookie.com/embed/djWjBn57AxQ"
+                  data-image="https://i.ytimg.com/vi/djWjBn57AxQ/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/djWjBn57AxQ/maxresdefault.jpg"
+                    alt="VERTICAL REEL"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>04 / VIDEO</span>
+                    <span>VERTICAL REEL ↗</span>
+                  </span>
+                  <span class="project-index">04</span>
+                </button>
+
+                <!-- PROJECT 05 Carousel LONG VIDEO -->
+                <button
+                  class="project project-wide"
+                  data-carousel="true"
+                  data-kind="video"
+                  data-video="https://www.youtube-nocookie.com/embed/1KcwMloaD98"
+                  data-title="LONG VIDEO"
+                  data-category="VIDEO"
+                  data-description="Long-form video for promoting events organized for organizations—filmed, edited, and directed by me."
+                  data-image="https://i.ytimg.com/vi/1KcwMloaD98/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/1KcwMloaD98/maxresdefault.jpg"
+                    alt="LONG VIDEO"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>05 / VIDEO</span>
+                    <span>LONG VIDEO ↗</span>
+                  </span>
+                  <span class="project-index">05</span>
+                </button>
+
+                <!-- PROJECT 06 LONG VIDEO (แสดงเฉพาะในหมวด VIDEO) -->
+                <button
+                  class="project project-wide"
+                  data-kind="video"
+                  data-video="https://www.youtube-nocookie.com/embed/QOA8fp_l88g"
+                  data-title="LONG VIDEO"
+                  data-category="VIDEO"
+                  data-description="Long-form video for promoting events organized for organizations—filmed, edited, and directed by me."
+                  data-image="https://i.ytimg.com/vi/QOA8fp_l88g/maxresdefault.jpg"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/QOA8fp_l88g/maxresdefault.jpg"
+                    alt="LONG VIDEO"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>06 / VIDEO</span>
+                    <span>LONG VIDEO ↗</span>
+                  </span>
+                  <span class="project-index">06</span>
+                </button>
+
+                <!-- PROJECT 07 SHORT VIDEO (คู่ซ้าย แสดงเฉพาะในหมวด VIDEO) -->
+                <button
+                  class="project project-tall"
+                  data-kind="video"
+                  data-title="VERTICAL REEL"
+                  data-category="VIDEO"
+                  data-description="Vertical short-form video."
+                  data-video="https://www.youtube-nocookie.com/embed/ZzUIXqTBtek"
+                  data-image="imgVid/Finalของจริง-Cover.jpg"
+                >
+                  <img
+                    src="imgVid/Finalของจริง-Cover.jpg"
+                    alt="VERTICAL REEL"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>07 / VIDEO</span>
+                    <span>VERTICAL REEL ↗</span>
+                  </span>
+                  <span class="project-index">07</span>
+                </button>
+
+                <!-- PROJECT 08 SHORT VIDEO (คู่ขวา แสดงเฉพาะในหมวด VIDEO) -->
+                <button
+                  class="project project-tall project-offset"
+                  data-kind="video"
+                  data-title="VERTICAL REEL"
+                  data-category="VIDEO"
+                  data-description="Vertical short-form video."
+                  data-video="https://www.youtube-nocookie.com/embed/VjKLt-V5Mts"
+                  data-image="imgVid/Finalของจริง-Cover.jpg"
+                >
+                  <img
+                    src="imgVid/Finalของจริง-Cover.jpg"
+                    alt="VERTICAL REEL"
+                    loading="lazy"
+                  />
+
+                  <span class="video-play">▶</span>
+                  <span class="project-meta">
+                    <span>08 / VIDEO</span>
+                    <span>VERTICAL REEL ↗</span>
+                  </span>
+                  <span class="project-index">08</span>
+                </button>
+              </div>
+
+              <button class="carousel-arrow carousel-next" aria-label="Next">
+                →
+              </button>
+            </div>
+
+            <div class="carousel-progress">
+              <span class="carousel-progress-bar"></span>
+            </div>
+          </section>
+
+          <!-- 02 PHOTOGRAPHY -->
+          <section class="gallery-group photo-group" data-category="photo">
+            <div class="gallery-heading">
+              <p class="eyebrow"><span>02</span> PHOTOGRAPHY / STILL IMAGES</p>
+              <span class="gallery-label">SELECTED PHOTOGRAPHS</span>
+            </div>
+
+            <div class="photo-gallery">
+              <!-- PROJECT 01 -->
+              <button
+                class="project project-wide"
+                data-kind="photo"
+                data-title="Into the Blue"
+                data-category="PHOTOGRAPHY"
+                data-description="A quiet study of ocean light and open space."
+                data-image="ImgDesign/19.png"
+              >
+                <img src="ImgDesign/19.png" alt="Ocean waves" loading="lazy" />
+
+                <span class="project-meta">
+                  <span>01 / PHOTOGRAPHY</span>
+                  <span>INTO THE BLUE ↗</span>
+                </span>
+                <span class="project-index">01</span>
+              </button>
+
+              <!-- PROJECT 02 -->
+              <button
+                class="project project-tall"
+                data-kind="photo"
+                data-title="After Hours"
+                data-category="PHOTOGRAPHY"
+                data-description="Neon, motion and the energy of the city after dark."
+                data-image="ImgDesign/15.png"
+              >
+                <img src="ImgDesign/15.png" alt="Night city" loading="lazy" />
+
+                <span class="project-meta">
+                  <span>02 / PHOTOGRAPHY</span>
+                  <span>AFTER HOURS ↗</span>
+                </span>
+                <span class="project-index">02</span>
+              </button>
+
+              <!-- PROJECT 03 -->
+              <button
+                class="project project-tall project-offset"
+                data-kind="photo"
+                data-title="Human Form"
+                data-category="PHOTOGRAPHY"
+                data-description="Portraiture focused on character, shape and natural light."
+                data-image="ImgDesign/13.png"
+              >
+                <img
+                  src="ImgDesign/13.png"
+                  alt="Editorial portrait"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>03 / PHOTOGRAPHY</span>
+                  <span>HUMAN FORM ↗</span>
+                </span>
+                <span class="project-index">03</span>
+              </button>
+
+              <!-- PROJECT 04 -->
+              <button
+                class="project project-wide"
+                data-kind="photo"
+                data-title="Still Life"
+                data-category="PHOTOGRAPHY"
+                data-description="Minimal forms and details in everyday scenes."
+                data-image="ImgDesign/21.png"
+              >
+                <img src="ImgDesign/21.png" alt="Still Life" loading="lazy" />
+
+                <span class="project-meta">
+                  <span>04 / PHOTOGRAPHY</span>
+                  <span>STILL LIFE ↗</span>
+                </span>
+                <span class="project-index">04</span>
+              </button>
+
+              <!-- PROJECT 05 -->
+              <button
+                class="project project-square project-offset"
+                data-kind="photo"
+                data-title="Still Life 02"
+                data-category="PHOTOGRAPHY"
+                data-description="Minimal forms and details in everyday scenes."
+                data-image="ImgDesign/12.png"
+              >
+                <img
+                  src="ImgDesign/12.png"
+                  alt="Still Life 02"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>05 / PHOTOGRAPHY</span>
+                  <span>STILL LIFE 02 ↗</span>
+                </span>
+                <span class="project-index">05</span>
+              </button>
+
+              <!-- PROJECT 06 -->
+              <button
+                class="project project-square "
+                data-kind="photo"
+                data-title="Still Life 02"
+                data-category="PHOTOGRAPHY"
+                data-description="Minimal forms and details in everyday scenes."
+                data-image="ImgDesign/10.png"
+              >
+                <img
+                  src="ImgDesign/10.png"
+                  alt="Still Life 02"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>06 / PHOTOGRAPHY</span>
+                  <span>STILL LIFE 06 ↗</span>
+                </span>
+                <span class="project-index">06</span>
+              </button>
+
+              <!-- PROJECT 07 -->
+              <button
+                class="project project-tall project-offset"
+                data-kind="photo"
+                data-title="Human Form"
+                data-category="PHOTOGRAPHY"
+                data-description="Portraiture focused on character, shape and natural light."
+                data-image="ImgDesign/11.png"
+              >
+                <img
+                  src="ImgDesign/11.png"
+                  alt="Editorial portrait"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>07 / PHOTOGRAPHY</span>
+                  <span>HUMAN FORM ↗</span>
+                </span>
+                <span class="project-index">07</span>
+              </button>
+
+              <!-- PROJECT 08 -->
+              <button
+                class="project project-tall "
+                data-kind="photo"
+                data-title="Human Form"
+                data-category="PHOTOGRAPHY"
+                data-description="Portraiture focused on character, shape and natural light."
+                data-image="ImgDesign/8.png"
+              >
+                <img
+                  src="ImgDesign/8.png"
+                  alt="Editorial portrait"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>08 / PHOTOGRAPHY</span>
+                  <span>HUMAN FORM ↗</span>
+                </span>
+                <span class="project-index">08</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- 03 WORK / BEHIND THE SCENES -->
+          <section class="gallery-group work-group" data-category="work">
+            <div class="gallery-heading">
+              <p class="eyebrow"><span>03</span> WORK / CREATIVE PROCESS</p>
+              <span class="gallery-label">BEHIND THE SCENES</span>
+            </div>
+
+            <div class="work-gallery">
+              <!-- WORK 01 -->
+              <button
+                class="project project-half"
+                data-kind="work"
+                data-title="Behind The Scenes"
+                data-category="WORK"
+                data-description="Behind the scenes of my creative process."
+                data-image="ImgWork/IMG_7596.jpg"
+              >
+                <img
+                  src="ImgWork/IMG_7596.jpg"
+                  alt="Behind the scenes"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>WORK / BTS</span>
+                  <span>BEHIND THE SCENES ↗</span>
+                </span>
+              </button>
+
+              <!-- WORK 02 -->
+              <button
+                class="project project-half"
+                data-kind="work"
+                data-title="On Set"
+                data-category="WORK"
+                data-description="Photography and video production process."
+                data-image="ImgWork/IMG_1160.jpg"
+              >
+                <img src="ImgWork/IMG_1160.jpg" alt="On set" loading="lazy" />
+
+                <span class="project-meta">
+                  <span>WORK / PROCESS</span>
+                  <span>ON SET ↗</span>
+                </span>
+              </button>
+
+              <!-- WORK 03 -->
+              <button
+                class="project project-half"
+                data-kind="work"
+                data-title="Behind The Scenes"
+                data-category="WORK"
+                data-description="Behind the scenes of my creative process."
+                data-image="ImgWork/IMG_7451.jpg"
+              >
+                <img
+                  src="ImgWork/IMG_7451.jpg"
+                  alt="Behind the scenes"
+                  loading="lazy"
+                />
+
+                <span class="project-meta">
+                  <span>WORK / 022</span>
+                  <span>BEHIND THE SCENES ↗</span>
+                </span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <p class="gallery-hint">
+          SELECT A PROJECT TO VIEW DETAILS <span>↗</span>
+        </p>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="statement section-pad" id="about">
+        <p class="eyebrow"><span>03</span> A LITTLE ABOUT ME</p>
+
+        <div class="statement-grid">
+          <h2>
+            NOT JUST<br />
+            IMAGES.<br />
+            <em>A POINT<br />OF VIEW.</em>
+          </h2>
+
+          <div class="about-copy">
+            <p class="about-name">HELLO, I'M <strong>Earth.</strong></p>
+
+            <p>
+              I’m a photography and video creator who loves finding stories in
+              light, atmosphere and everyday details. My goal is to create
+              visuals that feel honest, intentional and memorable.
+            </p>
+
+            <p class="small-note">
+              Portraits / Street / Travel / Lifestyle / Cinematic Film
+            </p>
+
+            <a class="text-link" href="#contact">
+              LET'S MAKE SOMETHING <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section section-pad" id="contact">
+        <p class="eyebrow"><span>04</span> HAVE A STORY TO TELL?</p>
+
+        <h2>
+          LET'S CREATE<br />
+          SOMETHING <em>REAL.</em>
+        </h2>
+
+        <a class="contact-email" href="mailto:samathi2005.06e@gmail.com">
+          SAMATHI2005.06E@GMAIL.COM ↗
+        </a>
+
+        <div class="contact-grid">
+          <div>
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:samathi2005.06e@gmail.com">
+              samathi2005.06e@gmail.com
+            </a>
+          </div>
+
+          <div>
+            <span class="contact-label">LINE</span>
+            <a
+              href="https://line.me/R/ti/p/samathi2548"
+              target="_blank"
+              rel="noopener"
+            >
+              @samathi2548 ↗
+            </a>
+          </div>
+
+          <div>
+            <span class="contact-label">INSTAGRAM</span>
+            <a
+              href="https://www.instagram.com/chikyu_xkz/"
+              target="_blank"
+              rel="noopener"
+            >
+              @chikyu_xkz ↗
+            </a>
+          </div>
+
+          <div>
+            <span class="contact-label">TIKTOK</span>
+            <a
+              href="https://www.tiktok.com/@arttalayjohn"
+              target="_blank"
+              rel="noopener"
+            >
+              @arttalayjohn ↗
+            </a>
+          </div>
+
+          <div>
+            <span class="contact-label">PHONE</span>
+            <a href="tel:0805544330"> 080-554-4330 </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <a class="brand" href="#home"> MY<span>PORTFOLIO</span><i>®</i> </a>
+
+      <span>
+        © <span id="year"></span> MYPORTFOLIO — MADE WITH INTENTION.
+      </span>
+
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+
+    <!-- PROJECT PREVIEW -->
+    <dialog class="project-dialog" aria-label="Project details">
+      <button class="dialog-close" aria-label="Close project">×</button>
+
+      <div class="dialog-content"></div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
