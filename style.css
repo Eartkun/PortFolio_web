@@ -119,7 +119,7 @@ footer {
 .hero-image {
   position: absolute;
   inset: 0;
-  background: url("ImgBG/IMG_5695.JPG") center 48% / cover;
+  background: url("ImgBG/ImgBGme.jpeg") center 48% / cover;
   opacity: 0.62;
   transform: scale(1.02);
   animation: heroIn 1.4s ease both;
